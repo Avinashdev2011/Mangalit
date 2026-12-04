@@ -1,0 +1,51 @@
+{
+    "ad_mode": 1,
+    "vpn_adblock_lock": 1,
+    "adb_allow_dismiss": 1,
+    "ads": {
+        "Banner_300x250": {
+            "status": 1,
+            "code1": "<script>\n  atOptions = {\n    'key' : 'c9d32dca0521fb900aafc0ed944be547',\n    'format' : 'iframe',\n    'height' : 250,\n    'width' : 300,\n    'params' : {}\n  };\n<\/script>\n<script src=\"https:\/\/rewindoutstanding.com\/c9d32dca0521fb900aafc0ed944be547\/invoke.js\"><\/script>"
+        },
+        "Banner_728x90": {
+            "status": 1,
+            "code1": "<script>\n  atOptions = {\n    'key' : 'c698465b24cc531487c13ba31724776e',\n    'format' : 'iframe',\n    'height' : 90,\n    'width' : 728,\n    'params' : {}\n  };\n<\/script>\n<script src=\"https:\/\/rewindoutstanding.com\/c698465b24cc531487c13ba31724776e\/invoke.js\"><\/script>"
+        },
+        "Banner_160x600": {
+            "status": 1,
+            "code1": "<script>\n  atOptions = {\n    'key' : 'c57a4a41a3aa10daba3768c0caded7b6',\n    'format' : 'iframe',\n    'height' : 600,\n    'width' : 160,\n    'params' : {}\n  };\n<\/script>\n<script src=\"https:\/\/rewindoutstanding.com\/c57a4a41a3aa10daba3768c0caded7b6\/invoke.js\"><\/script>"
+        },
+        "Banner_160x300": {
+            "status": 1,
+            "code1": "<script>\n  atOptions = {\n    'key' : '1edc7de28f87d0bf6f006b3d38361a08',\n    'format' : 'iframe',\n    'height' : 300,\n    'width' : 160,\n    'params' : {}\n  };\n<\/script>\n<script src=\"https:\/\/rewindoutstanding.com\/1edc7de28f87d0bf6f006b3d38361a08\/invoke.js\"><\/script>"
+        },
+        "Banner_468x60": {
+            "status": 1,
+            "code1": "<script>\n  atOptions = {\n    'key' : '606078d501fafb91edac37581626d24f',\n    'format' : 'iframe',\n    'height' : 60,\n    'width' : 468,\n    'params' : {}\n  };\n<\/script>\n<script src=\"https:\/\/rewindoutstanding.com\/606078d501fafb91edac37581626d24f\/invoke.js\"><\/script>"
+        },
+        "Smartlink": {
+            "status": 1,
+            "code1": "https:\/\/rewindoutstanding.com\/rkc7wtd7f4?key=5f50e3c320741f02a515a508aa54c41a"
+        },
+        "Popunder": {
+            "status": 1,
+            "code1": "<script src=\"https:\/\/rewindoutstanding.com\/c5\/0b\/98\/c50b983de43fa4ea3c15312ee85147b6.js\"><\/script>"
+        },
+        "Social_Bar": {
+            "status": 1,
+            "code1": "<script src=\"https:\/\/rewindoutstanding.com\/c4\/09\/2a\/c4092a980a9c3011206de8867136891e.js\"><\/script>"
+        },
+        "Banner_320x50": {
+            "status": 1,
+            "code1": "<script>\n  atOptions = {\n    'key' : 'c7a7a81c4c3eb2f188702da4f8eb5f9a',\n    'format' : 'iframe',\n    'height' : 50,\n    'width' : 320,\n    'params' : {}\n  };\n<\/script>\n<script src=\"https:\/\/rewindoutstanding.com\/c7a7a81c4c3eb2f188702da4f8eb5f9a\/invoke.js\"><\/script>"
+        },
+        "Native_Banner_4_1": {
+            "status": 1,
+            "code1": "<script async=\"async\" data-cfasync=\"false\" src=\"https:\/\/rewindoutstanding.com\/398faf90c2e1bcb09023ed81b6fb4825\/invoke.js\"><\/script>\n<div id=\"container-398faf90c2e1bcb09023ed81b6fb4825\"><\/div>"
+        },
+        "Sticky_Footer": {
+            "status": 1,
+            "code1": "<script>\n  atOptions = {\n    'key' : 'f31f9d510a76a8d67f1b2d7658739199', \n    'format' : 'iframe', \n    'height' : 50, \n    'width' : 320, \n    'params' : {}\n  };\n<\/script>\n<script src=\"https:\/\/rewindoutstanding.com\/f31f9d510a76a8d67f1b2d7658739199\/invoke.js\"><\/script>"
+        }
+    }
+}
