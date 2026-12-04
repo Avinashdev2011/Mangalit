@@ -1,0 +1,53 @@
+User-agent: *
+# Block admin and sensitive logs
+Disallow: /admin
+Disallow: /test
+Disallow: /cron.log
+Disallow: /corn.log
+Disallow: /history_debug.log
+Disallow: /reading_debug.log
+Disallow: /uploads/
+
+# Allow main site sections
+Allow: /manga/
+Allow: /category/
+Allow: /author/
+Allow: /completed
+Allow: /ongoing
+Allow: /images/
+
+# Block thin/duplicate content from indexing
+Disallow: /drop-result
+Disallow: /login
+Disallow: /register
+Disallow: /dashboard
+
+# Sitemap locations
+Sitemap: https://mangalit.org/sitemap.php
+
+# Crawl-delay for search engines
+Crawl-delay: 1
+
+# Host directive
+Host: https://mangalit.org
+
+# Google-specific directives
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+# Bing-specific directives
+User-agent: bingbot
+Allow: /
+Crawl-delay: 2
+
+# Allow SEO audit tools
+User-agent: AhrefsBot
+Allow: /
+
+User-agent: SemrushBot
+Allow: /
+
+# Allow image crawling for Google Image SEO
+User-agent: Googlebot-Image
+Allow: /images/
