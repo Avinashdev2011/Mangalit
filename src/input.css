@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@config "../tailwind.config.js";
+
+@theme {
+  --font-plus-jakarta: "Plus Jakarta Sans", sans-serif;
+  --font-inter: "Inter", sans-serif;
+
+  --color-accent: #ef4444;
+  --color-accent-deep: #b91c1c;
+
+  --shadow-premium: 0 20px 50px rgba(0, 0, 0, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.05);
+}
+
+@layer base {
+  * {
+    @apply border-white/5;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#070707] text-zinc-100 antialiased overflow-x-hidden;
+    font-family: var(--font-inter);
+    background-image:
+      radial-gradient(circle at 0% 0%, rgba(239, 68, 68, 0.05) 0%, transparent 40%),
+      radial-gradient(circle at 100% 100%, rgba(239, 68, 68, 0.03) 0%, transparent 40%),
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    @apply bg-red-600/30 text-white;
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-1.5 h-1.5;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-zinc-800 rounded-full border-2 border-transparent bg-clip-padding hover:bg-red-600 transition-colors;
+  }
+}
+
+@layer components {
+  .glass-stat {
+    @apply bg-white/[0.02] backdrop-blur-3xl border border-white/[0.05];
+    box-shadow: var(--shadow-premium);
+  }
+
+  .neural-border {
+    @apply relative overflow-hidden;
+  }
+
+  .neural-border::after {
+    content: '';
+    @apply absolute inset-0 border border-white/5 rounded-[inherit] pointer-events-none;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, transparent 40%, transparent 60%, rgba(255, 255, 255, 0.05) 100%);
+  }
+
+  .manga-card {
+    @apply relative bg-zinc-900/40 rounded-3xl overflow-hidden border border-white/5 transition-all duration-500 hover:border-red-500/30;
+  }
+
+  .manga-card:hover {
+    @apply -translate-y-2 scale-[1.02];
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6), 0 0 20px rgba(239, 68, 68, 0.1);
+  }
+
+  .btn-premium-red {
+    @apply relative px-8 py-4 rounded-2xl font-black uppercase tracking-widest text-[10px] overflow-hidden transition-all duration-300;
+    @apply bg-red-600 text-white hover:bg-red-500;
+    box-shadow: 0 0 30px rgba(239, 68, 68, 0.2);
+  }
+
+  .btn-premium-glass {
+    @apply relative px-8 py-4 rounded-2xl font-black uppercase tracking-widest text-[10px] overflow-hidden transition-all duration-300;
+    @apply bg-white/5 text-white border border-white/10 hover:bg-white/10;
+  }
+
+  .input-premium {
+    @apply w-full bg-black/40 border border-white/10 rounded-2xl px-6 py-4 text-sm font-medium text-white outline-none transition-all placeholder-zinc-700;
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+  }
+
+  .input-premium:focus {
+    @apply border-red-500/50;
+    box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.1);
+  }
+
+  .label-tech {
+    @apply text-[9px] font-black uppercase tracking-[0.4em] text-zinc-500 mb-4 inline-block;
+  }
+}
+
+@layer utilities {
+  .text-glow-red {
+    text-shadow: 0 0 15px rgba(239, 68, 68, 0.5);
+  }
+
+  .bg-radial-red {
+    background: radial-gradient(circle at center, rgba(239, 68, 68, 0.15) 0%, transparent 70%);
+  }
+
+  .manga-title-history {
+    display: -webkit-box !important;
+    -webkit-line-clamp: 2 !important;
+    -webkit-box-orient: vertical !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    height: 2.5rem !important;
+    line-height: 1.25rem !important;
+  }
+}
+
+@keyframes pulse-red {
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+}
+
+.animate-pulse-red {
+  animation: pulse-red 2s infinite ease-in-out;
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 4s infinite ease-in-out;
+}
+
+.page-enter {
+  animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
